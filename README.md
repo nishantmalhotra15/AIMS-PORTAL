@@ -34,7 +34,7 @@ This platform manages course offerings and enrollment workflows involving three 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Nishant-8009/AIMS-Portal
+git clone https://github.com/NishantMalhotra15/AIMS-Portal
 cd AIMS-Portal
 ```
 
@@ -115,4 +115,4 @@ Feel free to fork this repository and submit a pull request.
 ## Contact
 
 Created by Nishant Malhotra 
-GitHub: [https://github.com/Nishant-8009](https://github.com/Nishant-8009)
+GitHub: [https://github.com/NishantMalhotra15](https://github.com/NishantMalhotra15)
